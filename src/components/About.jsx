@@ -30,8 +30,8 @@ const About = () => {
           </p>
           <div className="about-stats" aria-label="Background">
             <div><span className="stat-number">3.85</span><span className="stat-label">GPA / 4.00</span></div>
-            <div><span className="stat-number">6 yrs</span><span className="stat-label">ISP support</span></div>
-            <div><span className="stat-number">2023</span><span className="stat-label">UTDI graduate</span></div>
+            <div><span className="stat-number">10 yrs</span><span className="stat-label">Work experience</span></div>
+            <div><span className="stat-number">2023</span><span className="stat-label">University graduate</span></div>
           </div>
         </div>
       </div>

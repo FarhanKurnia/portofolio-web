@@ -14,9 +14,6 @@ const Contact = () => (
           <a className="contact-email" href="mailto:itsfarhankurnia@gmail.com">
             itsfarhankurnia@gmail.com
           </a>
-          <a className="contact-phone" href="tel:+6283866541337">
-            +62 838 6654 1337
-          </a>
           <div className="contact-socials">
             <a href="https://github.com/FarhanKurnia" target="_blank" rel="noreferrer">GitHub ↗</a>
             <a href="https://linkedin.com/in/farhan-kurnia" target="_blank" rel="noreferrer">LinkedIn ↗</a>
