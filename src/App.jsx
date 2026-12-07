@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import ScrollProgress from './components/ScrollProgress';
+import ScrollTransition from './components/ScrollTransition';
 import Home from './components/Home';
 import About from './components/About';
 import Skills from './components/Skills';
@@ -14,6 +15,7 @@ import ProjectDetail from './components/ProjectDetail';
 const MainLayout = ({ toggleTheme, theme }) => (
   <>
     <ScrollProgress />
+    <ScrollTransition />
     <Navbar toggleTheme={toggleTheme} theme={theme} />
     <main>
       <Home />
@@ -34,9 +36,7 @@ function App() {
     document.documentElement.classList.toggle('dark', theme === 'dark');
   }, [theme]);
 
-  const toggleTheme = () => {
-    setTheme(theme === 'dark' ? 'light' : 'dark');
-  };
+  const toggleTheme = () => setTheme((current) => current === 'dark' ? 'light' : 'dark');
 
   return (
     <Router basename={import.meta.env.BASE_URL}>

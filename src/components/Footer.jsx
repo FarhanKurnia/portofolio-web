@@ -2,10 +2,10 @@ import React from 'react';
 
 const Footer = () => {
   return (
-    <footer className="snap-footer bg-gray-900 dark:bg-gray-900 text-white py-8">
-      <div className="container mx-auto px-4 text-center">
-
-        <p>&copy; 2026 Farhan Kurnia. All rights reserved.</p>
+    <footer className="site-footer">
+      <div className="page-width footer-inner">
+        <span>© {new Date().getFullYear()} Farhan Kurnia</span>
+        <span>Made thoughtfully, in Yogyakarta.</span>
       </div>
     </footer>
   );

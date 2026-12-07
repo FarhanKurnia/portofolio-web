@@ -1,5 +1,5 @@
   
-**Farhan Kurnia Ragil Syahputra**  
+**Farhan Kurnia**  
 itsfarhankurnia@gmail.com | [linkedin.com/in/farhan-kurnia](http://linkedin.com/in/farhan-kurnia) | [github.com/FarhanKurnia](https://github.com/FarhanKurnia) 
 
 **SUMMARY**

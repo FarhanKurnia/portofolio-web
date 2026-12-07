@@ -6,16 +6,25 @@ const ScrollProgress = () => {
   useEffect(() => {
     const handleScroll = () => {
       const totalHeight = document.documentElement.scrollHeight - window.innerHeight;
-      const progress = (window.scrollY / totalHeight) * 100;
+      const progress = totalHeight > 0 ? Math.min(window.scrollY / totalHeight, 1) : 0;
       setScrollProgress(progress);
     };
 
+    handleScroll();
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
   return (
-    <div className="fixed top-0 left-0 w-full h-1 bg-blue-600 z-20" style={{ width: `${scrollProgress}%` }} />
+    <div
+      className="scroll-progress"
+      style={{ transform: `scaleX(${scrollProgress})` }}
+      role="progressbar"
+      aria-label="Page reading progress"
+      aria-valuemin="0"
+      aria-valuemax="100"
+      aria-valuenow={Math.round(scrollProgress * 100)}
+    />
   );
 };
 

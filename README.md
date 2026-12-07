@@ -17,7 +17,9 @@ This portfolio is built using:
 
 ## ✨ Features
 - **Responsive Design:** Fully optimized for all screen sizes (Mobile, Tablet, Desktop).
-- **Interactive UI:** Smooth scroll animations and hover effects powered by Framer Motion.
+- **Full-page Scrolling:** Native CSS scroll snapping aligns each portfolio section to the viewport.
+- **Mobile Project Gallery:** Projects can be browsed in a horizontal, touch-friendly carousel on small screens.
+- **Interactive UI:** Subtle section transitions and hover effects support the content without distracting from it.
 - **Project Gallery:** Detailed showcase of my professional and personal projects.
 - **Skills Section:** Comprehensive breakdown of my technical expertise in Backend, Frontend, and Tools.
 - **Downloadable Resume:** Direct access to my latest CV.

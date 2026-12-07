@@ -1,30 +1,45 @@
 const skills = {
   backend: [
-    "PHP",
     "Golang",
+    "PHP",
+    "Gin",
+    "Fiber",
     "Laravel",
     "Lumen",
-    "REST API",
+    "RESTful APIs",
+    "Kafka",
     "JWT",
     "MySQL",
     "PostgreSQL",
     "Microservices",
-    "Docker"
+    "WebSocket"
   ],
   frontend: [
     "JavaScript",
     "React.js",
-    "HTML",
-    "CSS",
+    "Angular",
     "Tailwind CSS",
-    "Flutter"
+    "Flutter",
+    "Dart"
+  ],
+  projectDelivery: [
+    "Agile / Scrum",
+    "Sprint planning",
+    "Backlog prioritization",
+    "SDLC",
+    "PRDs & technical documentation",
+    "Stakeholder management",
+    "Cross-functional leadership"
   ],
   tools: [
-    "GIT",
+    "Git",
+    "Docker",
+    "Midtrans",
+    "Pusher",
+    "Linux",
     "WordPress",
     "Networking",
-    "Server",
-    "Communication",
+    "Server management",
     "Troubleshooting"
   ]
 };
